@@ -8,5 +8,4 @@ Em um regime opressivo, uma ladra negra e um caçador de sua etnia formam uma al
 
 #### Heading 4
 
-Welcome to the estudostechwriter wiki!
 
